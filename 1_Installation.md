@@ -20,7 +20,7 @@ LiCSBAS needs following modules in Python3.
 pip install data_downloader
 ```
 
-One of the easiest ways to prepare the environment is installing **[Anaconda](https://www.anaconda.com/distribution/)**. Anaconda includes all required modules **except gdal**. After installing Anaconda, install gdal, e.g., by
+For other package, one of the easiest ways to prepare the environment is installing **[Anaconda](https://www.anaconda.com/distribution/)**. Anaconda includes all required modules **except gdal**. After installing Anaconda, install gdal, e.g., by
 
 ``` bash
 conda install gdal
@@ -36,7 +36,7 @@ conda install gdal astropy beautifulsoup4 matplotlib numpy h5py requests statsmo
 
 ``` bash
 cd <your_LiCSBAS_path>
-git clone https://github.com/yumorishita/LiCSBAS.git
+git clone https://github.com/Fanchengyan/LiCSBAS.git
 ```
 
 Then,
@@ -45,4 +45,3 @@ Then,
 source <your_LiCSBAS_path>/LiCSBAS/bashrc_LiCSBAS.sh
 ```
 
-You can add the line above to your ~/.bashrc.
